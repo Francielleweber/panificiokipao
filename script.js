@@ -8,7 +8,7 @@ const products = [
     { id: 6, name: "Pão de Xis 15cm", price: 9.50, category: "xis", imgSrc: "xis.png", description: "Pacote com 5 unidades." },
     { id: 7, name: "Pão de Xis 17cm", price: 9.50, category: "xis", imgSrc: "xis.png", description: "Pacote com 5 unidades." },
     { id: 8, name: "Pão de Xis 18cm", price: 9.50, category: "xis", imgSrc: "xis.png", description: "Pacote com 4 unidades." },
-    { id: 9, name: "Pão de Bauru", price: 10,50, category: "especiais", imgSrc: "bauru.png", description: "Pacote com 5 unidades. Por encomenda." },
+    { id: 9, name: "Pão de Bauru", price: 10.50, category: "especiais", imgSrc: "bauru.png", description: "Pacote com 5 unidades. Por encomenda." },
     { id: 10, name: "Doguinho 12cm", price: 14.00, category: "hotdog", imgSrc: "doguinho.png", description: "Pacote com 10 unidades, 50g. Por encomenda." },
     { id: 11, name: "Pão de Hot Dog 18cm", price: 14.80, category: "hotdog", imgSrc: "dog.png", description: "Pacote com 8 unidades, 80g." },
     { id: 12, name: "Pão de Hot Dog 22cm", price: 19.00, category: "hotdog", imgSrc: "dog.png", description: "Pacote com 10 unidades, 100g." },
