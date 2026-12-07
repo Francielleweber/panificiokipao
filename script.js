@@ -4,7 +4,7 @@ const products = [
     { id: 2, name: "Pão Australiano", price: 22.00, category: "hamburger", imgSrc: "australiano.png", description: "Pacote com 10 unidades. Por encomenda." },
     { id: 3, name: "Pão Brioche", price: 22.00, category: "hamburger", imgSrc: "brioche.png", description: "Pacote com 10 unidades. Por encomenda." },
     { id: 4, name: "Pão de Kachurrasco", price: 9.50, category: "especiais", imgSrc: "kachurrasco.png", description: "Pacote com 5 unidades, tamanho 20cm. Por encomenda." },
-    { id: 5, name: "Pão de Baguete", price: 10.00, category: "especiais", imgSrc: "baguete.png", description: "Pacote com 5 unidades, tamanho 28cm. Por encomenda." },
+    { id: 5, name: "Pão de Baguete", price: 10.50, category: "especiais", imgSrc: "baguete.png", description: "Pacote com 5 unidades, tamanho 28cm. Por encomenda." },
     { id: 6, name: "Pão de Xis 15cm", price: 9.50, category: "xis", imgSrc: "xis.png", description: "Pacote com 5 unidades." },
     { id: 7, name: "Pão de Xis 17cm", price: 9.50, category: "xis", imgSrc: "xis.png", description: "Pacote com 5 unidades." },
     { id: 8, name: "Pão de Xis 18cm", price: 9.50, category: "xis", imgSrc: "xis.png", description: "Pacote com 4 unidades." },
