@@ -13,7 +13,7 @@ const products = [
     { id: 11, name: "Pão de Hot Dog 18cm", price: 14.80, category: "hotdog", imgSrc: "dog.png", description: "Pacote com 8 unidades, 80g." },
     { id: 12, name: "Pão de Hot Dog 22cm", price: 19.00, category: "hotdog", imgSrc: "dog.png", description: "Pacote com 10 unidades, 100g." },
     { id: 13, name: "Pão de Hot Dog 23cm", price: 11.60, category: "hotdog", imgSrc: "dog.png", description: "Pacote com 6 unidades, 120g." },
-    { id: 14, name: "Pão de Cachorrinho de Festa", price: 85.00, category: "hotdog", imgSrc: "cachorrinho.png", description: "Pacote com 1000 unidades, mini tamanho para festas. Por encomenda." },
+    { id: 14, name: "Pão de Cachorrinho de Festa", price: 85.00, category: "hotdog", imgSrc: "cachorrinho.png", description: "Pacote com 100 unidades, mini tamanho para festas. Por encomenda." },
     { id: 15, name: "Pão de Mini Hambúrguer", price: 95.00, category: "hamburger", imgSrc: "miniham.png", description: "Pacote com 100 unidades, para hambúrgueres de festa. Por encomenda." },
     { id: 16, name: "Pão de Forma", price: 23.00, category: "especiais", imgSrc: "forma.png", description: "Pacote fatiado, ideal para sanduíches naturais." },
     { id: 17, name: "Gelo 10Kg", price: 18.00, category: "especiais", imgSrc: "gelo.png", description: "Pacote 10Kg." },
